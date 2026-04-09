@@ -1,0 +1,5 @@
+{
+  "name": "BurnCD",
+  "description": "A retro-styled virtual mix disc creator with burning simulation and tracklist management.",
+  "requestFramePermissions": []
+}
